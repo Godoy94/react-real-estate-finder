@@ -1,6 +1,6 @@
 # MoradaSP — Busca de imóveis em São Paulo
 
-Aplicação de busca de imóveis para **comprar ou alugar** na região de São Paulo, construída com React 18, TypeScript e Vite. Os dados são fictícios e locais (32 imóveis com coordenadas), servidos por um serviço mock com latência simulada via TanStack Query. Nenhuma chave de API é necessária.
+Aplicação de busca de imóveis para **comprar ou alugar** na região de São Paulo, construída com React 19, TypeScript e Vite. Os dados são fictícios e locais (32 imóveis com coordenadas), servidos por um serviço mock com latência simulada via TanStack Query. Nenhuma chave de API é necessária.
 
 ![Tela inicial do MoradaSP com lista de imóveis e mapa](docs/screenshot.png)
 
@@ -18,10 +18,10 @@ Aplicação de busca de imóveis para **comprar ou alugar** na região de São P
 
 ## Stack
 
-- React 18 + TypeScript + Vite
+- React 19 + TypeScript + Vite
 - React Router 6
 - TanStack Query 5
-- react-leaflet 4 + Leaflet (OpenStreetMap)
+- react-leaflet 5 + Leaflet (OpenStreetMap)
 - React Hook Form
 - Vitest + Testing Library + jsdom 26
 - ESLint 9+
